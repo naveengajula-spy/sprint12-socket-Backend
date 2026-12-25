@@ -1,7 +1,6 @@
-# Sprint 12 Track B — Socket.io Backend
+# Sprint 12 Track B — Socket.io Frontend
 
-Real-time chat server using Express and Socket.io with room segregation (General, Tech Support), typing indicators, and in-memory room history.
+React + Vite chat client for PulseSocket with session identity, room switching (General, Tech Support), typing indicators, and localStorage persistence.
 
 ## Env Vars
-- PORT=5001
-- CLIENT_URL=http://localhost:5173
+- VITE_SOCKET_URL=http://localhost:5001
